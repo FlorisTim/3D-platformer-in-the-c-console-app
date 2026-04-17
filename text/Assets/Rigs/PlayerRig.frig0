@@ -1,0 +1,76 @@
+﻿#Version 0
+
+RIG_START
+Player
+
+BONE_START
+NAME
+Player_Torso
+PARENT
+-1
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+0, 10.5, 0
+diroff
+0, 0, 0
+BONE_END
+BONE_START
+NAME
+Player_Right_leg
+PARENT
+0
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+-2.5, -11.5, 0
+diroff
+0, 0, 0
+BONE_END
+BONE_START
+NAME
+Player_Left_Leg
+PARENT
+0
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+2.5, -11.5, 0
+diroff
+0, 0, 0
+BONE_END
+BONE_START
+NAME
+Player_Right_Arm
+PARENT
+0
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+-6, -1, 0
+diroff
+0, 0, 0
+BONE_END
+BONE_START
+NAME
+Player_Left_Arm
+PARENT
+0
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+6, -1, 0
+diroff
+0, 0, 0
+BONE_END
+RIG_END

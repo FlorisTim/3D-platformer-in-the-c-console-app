@@ -1,0 +1,48 @@
+#Version 0
+
+RIG_START
+Enemy
+
+BONE_START
+NAME
+Enemy_torso
+PARENT
+-1
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+0, 5, 0
+diroff
+0, 0, 0
+BONE_END
+BONE_START
+NAME
+Enemy_leg
+PARENT
+0
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+2, -3, 0
+diroff
+0, 0, 0
+BONE_END
+BONE_START
+NAME
+Enemy_leg2
+PARENT
+0
+pos
+0, 0, 0
+dir
+0, 0, 0
+posoff
+-2, -3, 0
+diroff
+0, 0, 0
+BONE_END
+RIG_END
